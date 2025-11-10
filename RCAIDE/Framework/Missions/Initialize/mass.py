@@ -1,0 +1,27 @@
+# RCAIDE/Framework/Missions/Initialization/mass.py
+# (c) Copyright 2024 Aerospace Research Community LLC
+# Created: Aug 2024, RCAIDE Team
+
+# ----------------------------------------------------------------------------------------------------------------------
+# Imports
+# ----------------------------------------------------------------------------------------------------------------------
+
+# RCAIDE Imports
+import RCAIDE.Framework as rcf
+
+# ----------------------------------------------------------------------------------------------------------------------
+# Initialize Mass
+# ----------------------------------------------------------------------------------------------------------------------
+
+
+def initialize_mass(state: "rcf.State",
+                    system: "rcf.System",
+                    settings: "rcf.Settings",
+                    ):
+
+    m_initial = state.initials.mass.total[-1, 0]
+    m_current = state.mass.total[0, 0]
+
+    state.mass.total += (m_initial - m_current)
+
+    return state, system, settings

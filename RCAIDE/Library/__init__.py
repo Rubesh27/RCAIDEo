@@ -7,7 +7,22 @@
 # ----------------------------------------------------------------------------------------------------------------------
 #  IMPORT
 # ----------------------------------------------------------------------------------------------------------------------
- 
+
 from . import Attributes
-from . import Components 
-from . import Methods 
+
+from .Component import Component, ComponentDimensions, ComponentAreas, ComponentFineness
+
+from .import Gases
+
+from . import Propellants
+
+from . import Planets
+
+from . import Atmospheres
+
+from . import Components
+from . import Methods
+
+
+
+
